@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://sviddcasino.com/sitemap.xml
+Sitemap: https://need4win.de/sitemap.xml

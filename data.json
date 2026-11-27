@@ -1,7 +1,7 @@
 {
   "name": "need4win.de",
   "site_name": "Need4Win Casino – 200 % Bonus und 10 % Cashback pro Woche",
-  "html_head": "<meta name=\"google-site-verification\" content=\"VloUlsv1p6LoigliJvT_IMu68gUvcPYnhAL2BKg05LY\" />\n<link rel=\"canonical\" href=\"https://sviddcasino.com/\">\n<link rel=\"alternate\" href=\"https://sviddcasino.com/\" hreflang=\"nb-NO\">\n<meta property=\"og:locale\" content=\"nb_NO\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Svidd Casino – Casino, Live Casino og Odds på ett sted\">\n<meta property=\"og:description\" content=\"Svidd Casino samler spilleautomater, live casino og odds med MGA-lisens. Les om velkomstbonus, Svidd Odds, innskudd, uttak, kundeservice og ansvarlig spill.\">\n<meta property=\"og:url\" content=\"https://sviddcasino.com/\">\n<meta property=\"og:site_name\" content=\"Svidd Casino\">\n<meta property=\"og:image\" content=\"https://sviddcasino.com/uploads/svidd-casino-baner.webp\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Svidd Casino – Casino, Live Casino og Odds på ett sted\">\n<meta name=\"twitter:description\" content=\"Svidd Casino samler spilleautomater, live casino og odds med MGA-lisens. Les om velkomstbonus, Svidd Odds, innskudd, uttak, kundeservice og ansvarlig spill.\">\n<meta name=\"twitter:image\" content=\"https://sviddcasino.com/uploads/svidd-casino-baner.webp\">",
+  "html_head": "<link rel=\"canonical\" href=\"https://need4win.de/\">\n<link rel=\"alternate\" href=\"https://need4win.de/\" hreflang=\"de-DE\">\n<meta property=\"og:locale\" content=\"de_DE\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Need4Win Casino – 200 % Bonus und 10 % Cashback pro Woche\">\n<meta property=\"og:description\" content=\"Need4Win Casino: Bonus auf die erste Einzahlung, 200 % bis 1.000 € auf die zweite, 10 % Cashback pro Woche, Shop, VIP, App, Slots und Live Casino.\">\n<meta property=\"og:url\" content=\"https://need4win.de/\">\n<meta property=\"og:site_name\" content=\"Need4Win Casino\">\n<meta property=\"og:image\" content=\"https://need4win.de/uploads/need4win-casino-baner.webp\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Need4Win Casino – 200 % Bonus und 10 % Cashback pro Woche\">\n<meta name=\"twitter:description\" content=\"Need4Win Casino: Bonus auf die erste Einzahlung, 200 % bis 1.000 € auf die zweite, 10 % Cashback pro Woche, Shop, VIP, App, Slots und Live Casino.\">\n<meta name=\"twitter:image\" content=\"https://need4win.de/uploads/need4win-casino-baner.webp\">",
   "template": "tupchiy",
   "language_code": "de-DE",
   "allow_indexing": false,
@@ -268,8 +268,8 @@
     }
   ],
   "url": "need4win.de",
-  "_generated_at": "2026-11-27T12:22:14.505Z",
+  "_generated_at": "2026-11-27T12:25:29.017Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-27T12:22:15.184Z",
-  "_deploy_trigger": "yk6db"
+  "_last_deploy": "2026-11-27T12:25:29.743Z",
+  "_deploy_trigger": "gco8ks"
 }
