@@ -1,7 +1,7 @@
 {
   "name": "need4win.de",
   "site_name": "Need4Win Casino – 200 % Bonus und 10 % Cashback pro Woche",
-  "html_head": "<meta name=\"google-site-verification\" content=\"ohTRkY9icrzwSw4uMqoccEmyjNrsRzW0bx0WnvpoTPY\" />\n<link rel=\"canonical\" href=\"https://need4win.de/\">\n<link rel=\"alternate\" href=\"https://need4win.de/\" hreflang=\"de-DE\">",
+  "html_head": "<meta name=\"google-site-verification\" content=\"ohTRkY9icrzwSw4uMqoccEmyjNrsRzW0bx0WnvpoTPY\" />\n<link rel=\"canonical\" href=\"https://need4win.de/\">",
   "template": "tupchiy",
   "language_code": "de-DE",
   "allow_indexing": true,
@@ -276,8 +276,8 @@
     }
   ],
   "url": "need4win.de",
-  "_generated_at": "2026-11-30T11:22:03.982Z",
+  "_generated_at": "2026-12-01T11:23:13.255Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-30T11:22:04.736Z",
-  "_deploy_trigger": "3pbvl4"
+  "_last_deploy": "2026-12-01T11:23:13.955Z",
+  "_deploy_trigger": "sc64d"
 }
